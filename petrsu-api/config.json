@@ -1,8 +1,0 @@
-{
-  "apiBase": "https://wasy.duckdns.org:9443/petrsu-api",
-  "mirrors": [
-    "https://wasy.is-a.dev/petrsu-api",
-    "https://wasy.is-a.dev/PetrSU.Widgets/api"
-  ],
-  "updatedAt": 1798278284
-}
